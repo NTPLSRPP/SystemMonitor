@@ -16,10 +16,8 @@ A lightweight system monitor widget for [Pock](https://github.com/pock/pock) tha
 
 ## Preview
 
-```
-CPU ████░░ 21%  |  MEM ██████░ 6.0G
-TMP ███░░░ 58°  |  DSK ████░░ 234G
-```
+![preview1](preview1.png)
+![alt text](preview2.png)
 
 ## Requirements
 
