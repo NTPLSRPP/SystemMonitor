@@ -1,0 +1,35 @@
+PODS:
+  - PockKit (0.3.1):
+    - PockKit/3rd (= 0.3.1)
+    - PockKit/Sources (= 0.3.1)
+    - TinyConstraints
+  - PockKit/3rd (0.3.1):
+    - TinyConstraints
+  - PockKit/Sources (0.3.1):
+    - PockKit/3rd
+    - TinyConstraints
+  - TinyConstraints (4.0.2)
+
+DEPENDENCIES:
+  - "PockKit (from `git@github.com:pock/pockkit.git`)"
+
+SPEC REPOS:
+  trunk:
+    - TinyConstraints
+
+EXTERNAL SOURCES:
+  PockKit:
+    :git: "git@github.com:pock/pockkit.git"
+
+CHECKOUT OPTIONS:
+  PockKit:
+    :commit: 335bc4c0edb4c9ad1beabe294f70cd39300dc577
+    :git: "git@github.com:pock/pockkit.git"
+
+SPEC CHECKSUMS:
+  PockKit: e600e0dd0deb9830c5df837c7b56838df1667f34
+  TinyConstraints: 7b7ccc0c485bb3bb47082138ff28bc33cd49897f
+
+PODFILE CHECKSUM: 826cb1b7a42acb8a3134a99f14221ce456767935
+
+COCOAPODS: 1.16.2

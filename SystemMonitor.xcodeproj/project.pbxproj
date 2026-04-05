@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A203AE3C5F70FEBA31EBF5C /* Pods_SystemMonitor.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FCC29AF6A688732995CFE877 /* Pods_SystemMonitor.framework */; };
+		243BECFB8BEDAB18A132DCAA /* SystemMonitorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A41DFA19C62605C6171C8DB /* SystemMonitorView.swift */; };
+		4F8392BBDECF3D321545AF57 /* SystemMonitorPrefs.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC69EEEE1322A8610F0EE582 /* SystemMonitorPrefs.swift */; };
+		734E6C56E3F73EA9E1C964F4 /* SystemMonitorWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F62D62C4260BEB24EAE5ED63 /* SystemMonitorWidget.swift */; };
+		90607FA64111CC16318A9EEF /* SMCReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B9A478206E34B38D0EA179 /* SMCReader.swift */; };
+		B248B15D234151423E6F6AAC /* SystemMonitorPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D869AE2B07E2277F0AAD29A /* SystemMonitorPreferences.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		056CACACEAF031AF6E4EE2CE /* Pods-SystemMonitor.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SystemMonitor.release.xcconfig"; path = "Target Support Files/Pods-SystemMonitor/Pods-SystemMonitor.release.xcconfig"; sourceTree = "<group>"; };
+		12AA04D5881CF31550D4A5E4 /* SystemMonitor-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "SystemMonitor-Bridging-Header.h"; sourceTree = "<group>"; };
+		27B9A478206E34B38D0EA179 /* SMCReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SMCReader.swift; sourceTree = "<group>"; };
+		38E620CD0BC1E5C63B08DC35 /* SystemMonitor.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SystemMonitor.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		4D869AE2B07E2277F0AAD29A /* SystemMonitorPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemMonitorPreferences.swift; sourceTree = "<group>"; };
+		6A41DFA19C62605C6171C8DB /* SystemMonitorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemMonitorView.swift; sourceTree = "<group>"; };
+		AAED03165F423449229A6B74 /* Pods-SystemMonitor.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SystemMonitor.debug.xcconfig"; path = "Target Support Files/Pods-SystemMonitor/Pods-SystemMonitor.debug.xcconfig"; sourceTree = "<group>"; };
+		BC69EEEE1322A8610F0EE582 /* SystemMonitorPrefs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemMonitorPrefs.swift; sourceTree = "<group>"; };
+		F62D62C4260BEB24EAE5ED63 /* SystemMonitorWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemMonitorWidget.swift; sourceTree = "<group>"; };
+		FCC29AF6A688732995CFE877 /* Pods_SystemMonitor.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SystemMonitor.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2F2BEE89F350F7BCBFDAA2D0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A203AE3C5F70FEBA31EBF5C /* Pods_SystemMonitor.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3162B04267624B5F57139AC3 /* SystemMonitor */ = {
+			isa = PBXGroup;
+			children = (
+				27B9A478206E34B38D0EA179 /* SMCReader.swift */,
+				12AA04D5881CF31550D4A5E4 /* SystemMonitor-Bridging-Header.h */,
+				4D869AE2B07E2277F0AAD29A /* SystemMonitorPreferences.swift */,
+				BC69EEEE1322A8610F0EE582 /* SystemMonitorPrefs.swift */,
+				6A41DFA19C62605C6171C8DB /* SystemMonitorView.swift */,
+				F62D62C4260BEB24EAE5ED63 /* SystemMonitorWidget.swift */,
+			);
+			path = SystemMonitor;
+			sourceTree = "<group>";
+		};
+		376E0483056A30B792B4177B = {
+			isa = PBXGroup;
+			children = (
+				3162B04267624B5F57139AC3 /* SystemMonitor */,
+				ACFCFDAF591B0326AAB2E2F2 /* Products */,
+				58D28001CE792337A4BD23E5 /* Pods */,
+				762CB75E9A85D3B753218B13 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		58D28001CE792337A4BD23E5 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				AAED03165F423449229A6B74 /* Pods-SystemMonitor.debug.xcconfig */,
+				056CACACEAF031AF6E4EE2CE /* Pods-SystemMonitor.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		762CB75E9A85D3B753218B13 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FCC29AF6A688732995CFE877 /* Pods_SystemMonitor.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		ACFCFDAF591B0326AAB2E2F2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				38E620CD0BC1E5C63B08DC35 /* SystemMonitor.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C0601DB6563F6577EB6AF437 /* SystemMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D6DA59281DCD098BF6F77D32 /* Build configuration list for PBXNativeTarget "SystemMonitor" */;
+			buildPhases = (
+				CF236DE5876F510FB71D671A /* [CP] Check Pods Manifest.lock */,
+				3CA1ED23F676948E463AA385 /* Sources */,
+				2F2BEE89F350F7BCBFDAA2D0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SystemMonitor;
+			productName = SystemMonitor;
+			productReference = 38E620CD0BC1E5C63B08DC35 /* SystemMonitor.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E2C8DF2D97AFD8C71FFAE6C6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C0601DB6563F6577EB6AF437 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 97E475AD425F43D805396DA7 /* Build configuration list for PBXProject "SystemMonitor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 376E0483056A30B792B4177B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ACFCFDAF591B0326AAB2E2F2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C0601DB6563F6577EB6AF437 /* SystemMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		CF236DE5876F510FB71D671A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SystemMonitor-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3CA1ED23F676948E463AA385 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90607FA64111CC16318A9EEF /* SMCReader.swift in Sources */,
+				B248B15D234151423E6F6AAC /* SystemMonitorPreferences.swift in Sources */,
+				4F8392BBDECF3D321545AF57 /* SystemMonitorPrefs.swift in Sources */,
+				243BECFB8BEDAB18A132DCAA /* SystemMonitorView.swift in Sources */,
+				734E6C56E3F73EA9E1C964F4 /* SystemMonitorWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		25E9FDA5CE0E2EB0F6BC4994 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4C21D2C7B61C93F9F633F691 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AAED03165F423449229A6B74 /* Pods-SystemMonitor.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = NO;
+				INFOPLIST_FILE = SystemMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACH_O_TYPE = mh_bundle;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				OTHER_LDFLAGS = (
+					"-framework",
+					IOKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ntplsrpp.pock.SystemMonitor;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "SystemMonitor/SystemMonitor-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = pock;
+			};
+			name = Debug;
+		};
+		5477F4E97CD316C7CDBEC5AB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BE05F3E5CB2B44C671E8F038 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 056CACACEAF031AF6E4EE2CE /* Pods-SystemMonitor.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = NO;
+				INFOPLIST_FILE = SystemMonitor/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACH_O_TYPE = mh_bundle;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				OTHER_LDFLAGS = (
+					"-framework",
+					IOKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ntplsrpp.pock.SystemMonitor;
+				SDKROOT = macosx;
+				SWIFT_OBJC_BRIDGING_HEADER = "SystemMonitor/SystemMonitor-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = pock;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		97E475AD425F43D805396DA7 /* Build configuration list for PBXProject "SystemMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25E9FDA5CE0E2EB0F6BC4994 /* Debug */,
+				5477F4E97CD316C7CDBEC5AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D6DA59281DCD098BF6F77D32 /* Build configuration list for PBXNativeTarget "SystemMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C21D2C7B61C93F9F633F691 /* Debug */,
+				BE05F3E5CB2B44C671E8F038 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E2C8DF2D97AFD8C71FFAE6C6 /* Project object */;
+}

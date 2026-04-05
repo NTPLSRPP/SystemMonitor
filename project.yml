@@ -1,0 +1,27 @@
+name: SystemMonitor
+options:
+  bundleIdPrefix: com.ntplsrpp.pock
+  deploymentTarget:
+    macOS: "10.15"
+
+targets:
+  SystemMonitor:
+    type: bundle
+    platform: macOS
+    sources:
+      - path: SystemMonitor
+        excludes:
+          - "Info.plist"
+    info:
+      path: SystemMonitor/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ntplsrpp.pock.SystemMonitor
+        MACOSX_DEPLOYMENT_TARGET: "10.15"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGN_STYLE: Automatic
+        COMBINE_HIDPI_IMAGES: NO
+        MACH_O_TYPE: mh_bundle
+        WRAPPER_EXTENSION: pock
+        SWIFT_OBJC_BRIDGING_HEADER: SystemMonitor/SystemMonitor-Bridging-Header.h
+        OTHER_LDFLAGS: "-framework IOKit"
